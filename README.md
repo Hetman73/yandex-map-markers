@@ -30,12 +30,17 @@
 
 ```text
 yandex-map-markers/
-├── addresses.xlsx          # Исходник (колонки: Улица, Дом)
-├── geocode_to_map.py       # Геокодинг + генерация HTML
-├── template.html           # Шаблон Яндекс.Карты
-├── andryuki_geocoded.csv   # Результат (label, street, house, lat, lon)
-├── andryuki_map.html       # Итоговая карта
-├── requirements.txt        # Зависимости
+├── data/
+│   ├── Андрюки.xlsx
+│   ├── andryuki_geocoded.csv
+│   └── andryuki_map.html      # итоговая карта
+├── src/
+│   ├── __init__.py
+│   ├── geocoder.py
+│   ├── process_addresses.py
+│   ├── generate_map.py
+│   └── template.html          # шаблон карты
+├── pyproject.toml
 └── README.md
 ```
 
