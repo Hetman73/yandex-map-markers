@@ -1,7 +1,7 @@
 [project]
-name = "paythonproject-9"
+name = "yandex-map-markers"
 version = "0.1.0"
-description = "Практика по logging (Skypro)"
+description = "репозитория Python, который создаёт геоточки (маркеры) на Яндекс Картах"
 authors = [
     {name = "Viktor Getjmanov", email = "palada1973@gmail.com"}
 ]
