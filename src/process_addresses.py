@@ -6,8 +6,8 @@ import pandas as pd
 from src.geocoder import geocode_address
 
 # Пути (относительно корня проекта)
-INPUT_FILE = Path("data/Андрюки.xlsx")
-OUTPUT_CSV = Path("andryuki_geocoded.csv")
+INPUT_FILE = Path("data/Беноково.xlsx")
+OUTPUT_CSV = Path("benokovo_geocoded.csv")
 
 # Пауза между запросами (сек) — чтобы не превысить лимит 1000/сутки
 SLEEP_BETWEEN = 0.25

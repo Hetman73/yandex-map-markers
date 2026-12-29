@@ -12,33 +12,34 @@
         }
     </style>
     <!-- Яндекс JS API 2.1 -->
-    <script src="https://api-maps.yandex.ru/2.1/?apikey=7c787862-0310-498b-8ab0-f9205b6c46f6&lang=ru_RU" type="text/javascript"></script>
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=7c787862-0310-498b-8ab0-f9205b6c46f6&lang=ru_RU"
+            type="text/javascript"></script>
 </head>
 <body>
-    <div id="map"></div>
-    <script>
-        const markers = __MARKERS_JSON__;
+<div id="map"></div>
+<script>
+    const markers = __MARKERS_JSON__;
 
-        ymaps.ready(init);
+    ymaps.ready(init);
 
-        function init() {
-            const map = new ymaps.Map("map", {
-                center: __CENTER__,
-                zoom: __ZOOM__,
-                controls: ["zoomControl", "fullscreenControl"]
+    function init() {
+        const map = new ymaps.Map("map", {
+            center: __CENTER__,
+            zoom: __ZOOM__,
+            controls: ["zoomControl", "fullscreenControl"]
+        });
+
+        markers.forEach(function (m) {
+            const placemark = new ymaps.Placemark([m.lat, m.lon], {
+                hintContent: "Улица: " + m.street + ", дом: " + m.house,
+                balloonContentBody: "Улица: " + m.street + ", дом: " + m.house
+            }, {
+                preset: "islands#blueCircleDotIcon",
+                iconCaption: ""          // ← пусто: подписи рядом с точкой нет
             });
-
-            markers.forEach(function (m) {
-                const placemark = new ymaps.Placemark([m.lat, m.lon], {
-                    balloonContentHeader: m.label,
-                    balloonContentBody: "Улица: " + m.street + "<br>Дом: " + m.house,
-                    hintContent: m.label
-                }, {
-                    preset: "islands#blueDotIcon"
-                });
-                map.geoObjects.add(placemark);
-            });
-        }
-    </script>
+            map.geoObjects.add(placemark);
+        });
+    }
+</script>
 </body>
 </html>

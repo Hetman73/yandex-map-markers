@@ -9,7 +9,7 @@ GEOCODER_API_KEY = os.getenv("GEOCODER_API_KEY", "")
 GEOCODER_URL = "https://geocode-maps.yandex.ru/1.x/"
 
 # Подсказка региона — можно менять для других населённых пунктов
-REGION_HINT = "Краснодарский край, Мостовский район, станица Андрюки"
+REGION_HINT = "Краснодарский край, Мостовский район, станица Беноково"
 
 
 def geocode_address(street: str, house: str, letter: str = "") -> dict | None:
@@ -59,6 +59,6 @@ def geocode_address(street: str, house: str, letter: str = "") -> dict | None:
 
 if __name__ == "__main__":
     # Тест на одном адресе (запускать из корня проекта: python -m src.geocoder)
-    result = geocode_address("Набережная", "1")
+    result = geocode_address("Энгельса", "4")
     print("Результат:", result)
     time.sleep(0.25)

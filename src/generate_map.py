@@ -7,10 +7,10 @@ ROOT_DIR = SRC_DIR.parent
 DATA_DIR = ROOT_DIR / "data"
 
 TEMPLATE_FILE = SRC_DIR / "template.html"
-CSV_FILE = DATA_DIR / "andryuki_geocoded.csv"
-OUTPUT_HTML = DATA_DIR / "andryuki_map.html"
+CSV_FILE = DATA_DIR / "benokovo_geocoded.csv"
+OUTPUT_HTML = DATA_DIR / "benokovo_map.html"
 
-CENTER = [44.286, 40.710]
+CENTER = [44.419939, 40.677698]
 ZOOM = 15
 
 

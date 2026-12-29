@@ -2,8 +2,8 @@ import pandas as pd
 from pathlib import Path
 
 DATA_DIR = Path("data")
-INPUT_CSV = DATA_DIR / "andryuki_geocoded.csv"
-OUTPUT_CSV = DATA_DIR / "andryuki_for_constructor.csv"
+INPUT_CSV = DATA_DIR / "benokovo_geocoded.csv"
+OUTPUT_CSV = DATA_DIR / "benokovo_for_constructor.csv"
 
 df = pd.read_csv(INPUT_CSV)
 
